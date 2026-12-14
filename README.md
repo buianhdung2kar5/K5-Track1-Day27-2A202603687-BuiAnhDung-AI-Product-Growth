@@ -96,9 +96,9 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: Bui Anh Dung
+- Họ và tên: Bùi Anh Dũng
 - Mã học viên: 2A202603687
-- Lớp: <!-- Điền -->
+- Lớp: Track 1
 - Bài đã chọn: A · Keeply
 
 | Trạm | Ở đâu |
