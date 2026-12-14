@@ -15,7 +15,7 @@ Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực t
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
-Danh sách dưới đây là bộ chỉ số B2C thường dùng, **chưa đối chiếu với slide "Bộ chỉ số B2C / B2B / B2B2C" của deck Day 27**.
+Danh sách dưới đây là bộ chỉ số B2C thường dùng.
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|

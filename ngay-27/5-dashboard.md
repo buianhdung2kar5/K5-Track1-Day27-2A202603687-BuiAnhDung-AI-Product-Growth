@@ -38,7 +38,7 @@ Mỗi cổng đúng **một** chỉ số gác cổng, một ngưỡng có số, 
 
 | Cổng | Chỉ số | Ngưỡng | Bằng chứng | Nếu trượt |
 |---|---|---|---|---|
-| Ngày 30 | L1 của đợt đăng ký tuần đầu, tách theo kênh | ít nhất một kênh đạt W4 ≥ 30,5% | Bảng giữ chân theo đợt và kênh | FIX: nhắm lại quảng cáo và sửa luồng ghi đầu tiên |
+| Ngày 30 | L1 của đợt đăng ký 07/12–13/12 (hết tuần 4 ngày 10/01/2027), tách theo kênh | ít nhất một kênh đạt W4 ≥ 30,5% | Bảng giữ chân theo đợt và kênh | FIX: nhắm lại quảng cáo và sửa luồng ghi đầu tiên |
 | Ngày 60 | O1 | ≤ 64,6% trong 30 ngày | Hoá đơn nhà cung cấp mô hình và báo cáo cổng thanh toán | PIVOT: thay gói miễn phí hằng tháng bằng dùng thử có hạn |
 | Ngày 90 | G1 | ≤ 8,5% mỗi tháng | Báo cáo gia hạn và huỷ từ cổng thanh toán | KILL: tắt quảng cáo trả tiền cho gói cá nhân |
 
